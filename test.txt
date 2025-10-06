@@ -1,0 +1,11 @@
+sw1
+sw2
+sw3
+
+router added
+r1
+r2
+r3
+
+firewall
+fire 1,2,3
